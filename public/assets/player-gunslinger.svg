@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="cloak" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#81d9ff"/>
+      <stop offset="100%" stop-color="#2485c5"/>
+    </radialGradient>
+  </defs>
+  <circle cx="64" cy="72" r="36" fill="url(#cloak)"/>
+  <circle cx="64" cy="49" r="20" fill="#f3cfb5"/>
+  <rect x="58" y="24" width="12" height="26" rx="6" fill="#3c4b7d"/>
+  <circle cx="57" cy="47" r="3" fill="#1d243f"/>
+  <circle cx="71" cy="47" r="3" fill="#1d243f"/>
+  <rect x="60" y="55" width="40" height="10" rx="4" fill="#4f5868" transform="rotate(-22 64 64)"/>
+  <rect x="90" y="45" width="12" height="14" rx="2" fill="#2b313b" transform="rotate(-22 64 64)"/>
+</svg>
