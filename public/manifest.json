@@ -1,9 +1,9 @@
 {
-  "short_name": "Translator",
-  "name": "Translation Assistant",
+  "short_name": "Realtime",
+  "name": "Realtime Translation",
   "start_url": "/",
   "display": "standalone",
-  "theme_color": "#3182CE",
-  "background_color": "#FFFFFF",
-  "orientation": "portrait"
+  "theme_color": "#0e0e10",
+  "background_color": "#f7f7f8",
+  "orientation": "any"
 }
